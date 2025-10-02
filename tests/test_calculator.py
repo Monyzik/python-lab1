@@ -18,6 +18,7 @@ def test_calculate_prn():
     assert calculate_from_infix("(10 ** 3) - 7 * (3 % 2)") == 993
     assert calculate_from_infix("0 ** 0") == 1
     assert calculate_from_infix("1-(-(-1))") == 0
+    assert calculate_from_infix("-1 ** 2") == 1
 
 
 
