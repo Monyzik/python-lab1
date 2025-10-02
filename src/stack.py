@@ -33,9 +33,7 @@ class Stack:
                 self.end = tmp
 
     def __len__(self) -> int:
-        if not self.start:
-            return 0
-        len: int = 1
+        len: int = 0
         current: Node | None = self.start
         while current:
             len += 1
